@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**CennetNur4/CennetNur4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🙋‍♀️ I'm **Cennet Nur**, Computer Engineering Student & Developer.
 
-Here are some ideas to get you started:
+## 📊 My GitHub Activity Graph
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=CennetNur4&theme=tokyo-night)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CennetNur4&show_icons=true&theme=tokyonight)
+
+## 🛠️ Top Languages by Code Lines
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CennetNur4&layout=compact&theme=tokyonight)
+
+---
